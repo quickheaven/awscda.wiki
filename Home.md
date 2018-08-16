@@ -26,6 +26,18 @@ Welcome to the awscda wiki!
 1. Max 256 characters per topic name.
 1. You can subscribe until 3 days.
 
+**SNS message structure**
+* MessageId
+* Message
+* Type
+* TopicArn
+* Timestamp
+* Subject
+* Signature
+* SignatureVersion
+* SigningCertURL
+* UnsubscribeURL
+
 ## SWF
 1. 100 domains per account.
 1. Max 1000 open activity tasks.
@@ -36,7 +48,7 @@ Welcome to the awscda wiki!
 1. each object size can be 0 byte to 5 TB.
 1. using general put method you can upload only 5 GB.
 1. For > 5 GB use multi part uploads.
-1. How ever if object size is > 100 Mb then amazon recommends us to use multi part upload.
+1. However if object size is > 100 Mb then amazon recommends us to use multi part upload.
 1. Check durability and availability values for s3 , s3 infrequent access, RRS ,Glacier
 1. Max 100 buckets per user.
 1. Bucket names should be 3-63 characters(check the rules)
@@ -45,6 +57,7 @@ Welcome to the awscda wiki!
 **EBS-Backed storage**
 1. Boottime<1min
 1. size 16TB
+
 **Instance-Backed storage**
 1. Boottime<5min
 1. size 10GB
