@@ -27,16 +27,26 @@ Welcome to the awscda wiki!
 1. You can subscribe until 3 days.
 
 **SNS message structure**
-* MessageId
-* Message
-* Type
-* TopicArn
-* Timestamp
-* Subject
-* Signature
-* SignatureVersion
-* SigningCertURL
-* UnsubscribeURL
+1. MessageId
+1. Message
+1. Type
+1. TopicArn
+1. Timestamp
+1. Subject
+1. Signature
+1. SignatureVersion
+1. SigningCertURL
+1. UnsubscribeURL
+
+**SNS simple API**
+1. CreateTopic
+1. DeleteTopic
+1. ListTopics
+1. ListSubscriptionsByTopic
+1. SetTopicAttributes
+1. GetTopicAttributes
+1. AddPermission
+1. RemovePermission
 
 ## SWF
 1. 100 domains per account.
