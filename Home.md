@@ -65,3 +65,6 @@ Welcome to the awscda wiki!
 ## Cloud Formation
 1. Unlimited templates but maximum 60 parameters per template,
 1. 200 stacks per account.
+
+## VPC
+1. 200 limit on the number of subnets that can be created per VPC
