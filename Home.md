@@ -12,7 +12,7 @@ Welcome to the awscda wiki!
 1. ThoroughOutPut calculations for both read and write.
 1. Item size collection should be <10 GB (Don't confuse between item size and item collection size check FAQ).
 1. Table size can be unlimited practically.
-
+1. 1 MB maximum limit of data that can be retrieved by a Scan operation
 ## SQS
 1. Messages can contain up to 256 KB.
 1. Default Visibility Time Out is 30 seconds maximum is 12 hrs.
