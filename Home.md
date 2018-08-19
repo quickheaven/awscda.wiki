@@ -73,7 +73,8 @@ Welcome to the awscda wiki!
 1. size 10GB
 
 ## Cloud Formation
-1. Unlimited templates but maximum 60 parameters per template,
+1. Unlimited templates
+1. maximum 60 parameters per template,
 1. 200 stacks per account.
 
 ## VPC
